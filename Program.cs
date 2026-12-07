@@ -43,7 +43,7 @@ namespace AppMain
             }
 
             Console.WriteLine("MostExpensive" + " " + mostExpensive);
-            Console.WriteLine("TotlalProducts" + " " + TotlalProducts);
+            Console.WriteLine("TotlalProduct" + " " + TotlalProducts);
         }
     }
 }
