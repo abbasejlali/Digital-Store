@@ -1,0 +1,14 @@
+D:\Projects\Digital-Store\bin\Debug\net10.0\Digital-Store.exe
+D:\Projects\Digital-Store\bin\Debug\net10.0\Digital-Store.deps.json
+D:\Projects\Digital-Store\bin\Debug\net10.0\Digital-Store.runtimeconfig.json
+D:\Projects\Digital-Store\bin\Debug\net10.0\Digital-Store.dll
+D:\Projects\Digital-Store\bin\Debug\net10.0\Digital-Store.pdb
+D:\Projects\Digital-Store\obj\Debug\net10.0\Digital-Store.GeneratedMSBuildEditorConfig.editorconfig
+D:\Projects\Digital-Store\obj\Debug\net10.0\Digital-Store.AssemblyInfoInputs.cache
+D:\Projects\Digital-Store\obj\Debug\net10.0\Digital-Store.AssemblyInfo.cs
+D:\Projects\Digital-Store\obj\Debug\net10.0\Digital-Store.csproj.CoreCompileInputs.cache
+D:\Projects\Digital-Store\obj\Debug\net10.0\Digital-Store.dll
+D:\Projects\Digital-Store\obj\Debug\net10.0\refint\Digital-Store.dll
+D:\Projects\Digital-Store\obj\Debug\net10.0\Digital-Store.pdb
+D:\Projects\Digital-Store\obj\Debug\net10.0\Digital-Store.genruntimeconfig.cache
+D:\Projects\Digital-Store\obj\Debug\net10.0\ref\Digital-Store.dll
